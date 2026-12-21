@@ -12,17 +12,17 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why You Keep Having the Same Dream: The Complete Guide to Recurring Dreams | ONERA</title>
+    <title>Why You Keep Having the Same Dream: The Complete Guide to Recurring Dreams | Dream Journal</title>
     <meta name="description" content="Why do recurring dreams happen? The complete guide to understanding why you keep having the same dream, the 10 most common recurring dreams, and how to stop them through somatic release.">
     <meta name="keywords" content="recurring dreams, why do I keep having the same dream, recurring dream meaning, stop recurring dreams, common recurring dreams, recurring nightmare, dream keeps coming back">
     <meta property="og:title" content="Why You Keep Having the Same Dream: The Complete Guide to Recurring Dreams">
     <meta property="og:description" content="60-75% of adults have recurring dreams. Here is why your subconscious keeps sending the same message — and how to finally receive it.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/recurring-dreams-complete-guide.html">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-01-25T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Guides">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Why You Keep Having the Same Dream: The Complete Guide to Recurring Dreams">
@@ -34,8 +34,8 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Why You Keep Having the Same Dream: The Complete Guide to Recurring Dreams",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-01-25",
         "description": "The complete guide to recurring dreams. Why they happen, the 10 most common recurring dreams, and how to stop them through somatic release."
     }
@@ -255,7 +255,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -411,7 +411,7 @@ footer {
                 <p style="color: var(--text-muted); font-size: 0.95rem;">This progression &mdash; from helpless falling to catching yourself to the dream dissolving &mdash; is the signature of somatic integration.</p>
             </div>
 
-            <h2>How to Stop a Recurring Dream: The ONERA Protocol</h2>
+            <h2>How to Stop a Recurring Dream: The Dream Journal Protocol</h2>
 
             <h3>Step 1: Map the Pattern</h3>
 
@@ -468,13 +468,14 @@ footer {
                 <a href="/blog/posts/somatic-dream-release-guide.html">Somatic Dream Release</a>
                 <a href="/blog/posts/nightmare-healing-guide.html">Nightmare Healing</a>
                 <a href="/blog/posts/lucid-dreaming-complete-guide.html">Lucid Dreaming</a>
+                <a href="/blog/posts/recurring-dream-meaning.html">Recurring Dreams Dream Meaning</a>
             </div>
 
             <hr>
 
             <div class="article-cta">
-                <h3>Break the cycle with ONERA</h3>
-                <p>ONERA tracks your recurring dreams, identifies the emotional pattern, maps the body location, and guides you through targeted somatic release. The dream keeps coming back because the message hasn't landed in your body. ONERA helps it land &mdash; and let go.</p>
+                <h3>Break the cycle with Dream Journal</h3>
+                <p>Dream Journal tracks your recurring dreams, identifies the emotional pattern, maps the body location, and guides you through targeted somatic release. The dream keeps coming back because the message hasn't landed in your body. Dream Journal helps it land &mdash; and let go.</p>
                 <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
             </div>
 
@@ -517,8 +518,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

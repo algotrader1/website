@@ -1,4 +1,4 @@
-# Charte de Style Blog ONERA ✅
+# Charte de Style Blog Dream Journal ✅
 
 ## Principes Fondamentaux ✅
 - **Élégance** : Design minimaliste noir et blanc ✅
@@ -13,7 +13,7 @@
     <div class="particles-container" id="particles"></div>
     
     <nav class="nav-header">
-        <a href="/" class="logo-link">ONERA</a>
+        <a href="/" class="logo-link">Dream Journal</a>
         <div class="nav-links">
             <a href="/" class="nav-link">Home</a>
             <a href="/blog" class="nav-link">Blog</a>
@@ -100,7 +100,7 @@
 
 ## Navigation Standard ✅
 
-- Logo : "ONERA" uniquement ✅
+- Logo : "Dream Journal" uniquement ✅
 - 3 liens : Home, Blog, Founder's Letter ✅
 - Boutons avec hover effects élégants ✅
 - Pas d'émojis dans la navigation ✅
@@ -122,7 +122,7 @@ Pas d'autres émojis autorisés ✅
 
 ✅ **Animations progressives** : Chaque élément se charge un par un ✅
 ✅ **Typographie uniforme** : Mêmes tailles et poids partout ✅
-✅ **Logo ONERA** : Sur tous les articles ✅
+✅ **Logo Dream Journal** : Sur tous les articles ✅
 ✅ **Gradient sur titre** : Animation élégante obligatoire ✅
 ✅ **Particules subtiles** : Système d'animation discret ✅
 ✅ **Layout cohérent** : 900px max-width, padding standardisé ✅
@@ -145,9 +145,9 @@ Pas d'autres émojis autorisés ✅
 ### Métadonnées SEO ✅
 - Domaine : `dreaminsight.app` ✅
 - Open Graph et Twitter Cards ✅
-- Site name : "ONERA" ✅
+- Site name : "Dream Journal" ✅
 - Twitter handle : `@onera_dreams` ✅
-- Auteur : "ONERA Research Team" ✅
+- Auteur : "Dream Journal Research Team" ✅
 
 ### Structure Header Mise à Jour ✅
 ```html

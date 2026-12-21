@@ -12,21 +12,21 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wedding Dream Meaning: What Your Subconscious Is Telling You | ONERA</title>
+    <title>Wedding Dream Meaning: What Your Subconscious Is Telling You | Dream Journal</title>
     <meta name="description" content="Dreaming about wedding? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta name="keywords" content="wedding dream meaning, dream about wedding, what does wedding mean in a dream, wedding dream interpretation, wedding dream meaning">
-    <meta property="og:title" content="Wedding Dream Meaning: What Your Subconscious Is Telling You | ONERA">
+    <meta property="og:title" content="Wedding Dream Meaning: What Your Subconscious Is Telling You | Dream Journal">
     <meta property="og:description" content="Dreaming about wedding? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/wedding-dream-meaning.html">
     <meta property="og:image" content="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=1200&q=80">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-03-07T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Dictionary">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Wedding Dream Meaning: What Your Subconscious Is Telling You | ONERA">
+    <meta name="twitter:title" content="Wedding Dream Meaning: What Your Subconscious Is Telling You | Dream Journal">
     <meta name="twitter:description" content="Dreaming about wedding? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta name="twitter:site" content="@onera_dreams">
     <link rel="canonical" href="https://dreaminsight.app/blog/posts/wedding-dream-meaning.html">
@@ -34,9 +34,9 @@
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "Wedding Dream Meaning: What Your Subconscious Is Telling You | ONERA",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "headline": "Wedding Dream Meaning: What Your Subconscious Is Telling You | Dream Journal",
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-03-07",
         "description": "Dreaming about wedding? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it."
     }
@@ -248,7 +248,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -291,8 +291,6 @@ footer {
 <p>It also appears when you’re avoiding commitment. The groom is faceless. The venue is crumbling. The dress is torn. These dreams aren’t omens—they’re <em>mirrors</em>. They reflect the places where you’re holding back, where you’re afraid to fully step into the role you’ve chosen (or the one that’s chosen you).</p>
 
 <div class="research-box">
-    <p><strong>From the Onera Community:</strong></p>
-    <p>*"I kept dreaming I was late to my own wedding—running through empty streets in my dress, my shoes falling apart. Turns out, I was six months into planning my real wedding, and I’d been avoiding telling my mom I didn’t want her to walk me down the aisle. The dreams stopped when I finally said it out loud."* — L., 32</p>
     <p><em>Trauma research shows that avoidance dreams (like missing your wedding) often precede breakthroughs in therapy. The body rehearses what the mind can’t yet articulate.</em></p>
 </div>
 
@@ -399,13 +397,15 @@ footer {
     <a href="/blog/posts/house-dream-meaning.html">House dream meaning</a>
     <a href="/blog/posts/naked-in-public-dream-meaning.html">Naked in public dream meaning</a>
     <a href="/blog/posts/death-dream-meaning.html">Death dream meaning</a>
+    <a href="/blog/posts/waterfall-dream-meaning.html">Waterfall Dream Meaning</a>
+    <a href="/blog/posts/wedding-dress-dream-meaning.html">Wedding Dress Dream Meaning</a>
 </div>
 
 <hr>
 
 <div class="article-cta">
     <h3>When the Altar Feels Like a Cage</h3>
-    <p>Wedding dreams reveal the commitments your body remembers—even when your mind forgets. Onera maps the emotion to your physical form, then guides you through somatic release to dissolve the tension where it lives. Not interpretation. <em>Integration.</em></p>
+    <p>Wedding dreams reveal the commitments your body remembers—even when your mind forgets. Dream Journal maps the emotion to your physical form, then guides you through somatic release to dissolve the tension where it lives. Not interpretation. <em>Integration.</em></p>
     <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
 </div>
 
@@ -440,8 +440,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

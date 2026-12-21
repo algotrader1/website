@@ -12,21 +12,21 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Map Dream Meaning: What Your Subconscious Is Telling You | ONERA</title>
+    <title>Map Dream Meaning: What Your Subconscious Is Telling You | Dream Journal</title>
     <meta name="description" content="Dreaming about map? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta name="keywords" content="map dream meaning, dream about map, what does map mean in a dream, map dream interpretation, map dream meaning">
-    <meta property="og:title" content="Map Dream Meaning: What Your Subconscious Is Telling You | ONERA">
+    <meta property="og:title" content="Map Dream Meaning: What Your Subconscious Is Telling You | Dream Journal">
     <meta property="og:description" content="Dreaming about map? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/map-dream-meaning.html">
     <meta property="og:image" content="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1200&q=80">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-02-18T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Dictionary">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Map Dream Meaning: What Your Subconscious Is Telling You | ONERA">
+    <meta name="twitter:title" content="Map Dream Meaning: What Your Subconscious Is Telling You | Dream Journal">
     <meta name="twitter:description" content="Dreaming about map? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta name="twitter:site" content="@onera_dreams">
     <link rel="canonical" href="https://dreaminsight.app/blog/posts/map-dream-meaning.html">
@@ -34,9 +34,9 @@
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "Map Dream Meaning: What Your Subconscious Is Telling You | ONERA",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "headline": "Map Dream Meaning: What Your Subconscious Is Telling You | Dream Journal",
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-02-18",
         "description": "Dreaming about map? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it."
     }
@@ -248,7 +248,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -292,10 +292,6 @@ footer {
         <li>Receiving a diagnosis, financial news, or life change that forces you to redraw your entire future</li>
     </ul>
 
-    <div class="research-box">
-        <p>“I kept dreaming of a map where the roads kept erasing themselves. Turns out, my body was holding the stress of my divorce in my hips—like I was literally stuck between two paths. The somatic exercises helped me feel the ground again.”</p>
-        <p>&mdash; <em>Onera user, 42</em></p>
-    </div>
 
     <p>Research in somatic psychology (van der Kolk, 2014) shows that when we feel directionless, our bodies often <em>brace for impact</em>. Your jaw clenches as if bracing for bad news. Your breath shortens, preparing for fight-or-flight. The map dream isn’t just a metaphor—it’s your nervous system <strong>literally trying to navigate uncertainty</strong>.</p>
 
@@ -403,13 +399,14 @@ footer {
         <a href="/blog/posts/house-dream-meaning.html">House dream meaning</a>
         <a href="/blog/posts/water-dream-meaning.html">Water dream meaning</a>
         <a href="/blog/posts/drowning-dream-meaning.html">Drowning dream meaning</a>
+        <a href="/blog/posts/mask-dream-meaning.html">Mask Dream Meaning</a>
     </div>
 
     <hr>
 
     <div class="article-cta">
         <h3>When the Map No Longer Fits</h3>
-        <p>Your dreams of maps aren’t just about direction—they’re about the <em>embodied tension</em> of not knowing. Onera helps you decode the symbolism, map the emotions to your body, and release the stored stress with somatic exercises tailored to your nervous system.</p>
+        <p>Your dreams of maps aren’t just about direction—they’re about the <em>embodied tension</em> of not knowing. Dream Journal helps you decode the symbolism, map the emotions to your body, and release the stored stress with somatic exercises tailored to your nervous system.</p>
         <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
     </div>
 
@@ -444,8 +441,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

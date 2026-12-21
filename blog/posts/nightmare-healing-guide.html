@@ -12,17 +12,17 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>From Nightmares to Healing: How Your Worst Dreams Are Your Best Medicine | ONERA</title>
+    <title>From Nightmares to Healing: How Your Worst Dreams Are Your Best Medicine | Dream Journal</title>
     <meta name="description" content="Nightmares are not malfunctions — they are your psyche's deepest healing mechanism. Learn the neuroscience of nightmares, the 7 root causes, common nightmare meanings, and somatic techniques to transform them.">
     <meta name="keywords" content="nightmare meaning, why do I have nightmares, nightmare healing, stop nightmares, nightmare therapy, bad dreams meaning, recurring nightmares, nightmare causes, somatic nightmare release">
     <meta property="og:title" content="From Nightmares to Healing: How Your Worst Dreams Are Your Best Medicine">
     <meta property="og:description" content="Your worst dreams are doing your deepest healing work. Learn how to receive the message, release the tension, and transform nightmares into medicine.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/nightmare-healing-guide.html">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-01-23T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Guides">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="From Nightmares to Healing: How Your Worst Dreams Are Your Best Medicine">
@@ -34,8 +34,8 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "From Nightmares to Healing: How Your Worst Dreams Are Your Best Medicine",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-01-23",
         "description": "Nightmares are not malfunctions — they are your psyche's deepest healing mechanism. Learn the neuroscience, root causes, and somatic techniques to transform nightmares into healing."
     }
@@ -255,7 +255,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -398,9 +398,9 @@ footer {
 
             <p>Peter Levine's Somatic Experiencing approach adds the body dimension to nightmare work. Instead of just reimagining the dream, you track the physical sensations the nightmare produces &mdash; trembling, constriction, heat, numbness &mdash; and allow them to complete their natural discharge cycle. The body stores incomplete survival responses (the fight you couldn't fight, the flight you couldn't take). <a href="/blog/posts/somatic-dream-release-guide.html" class="internal-link">Somatic release</a> lets those responses finish.</p>
 
-            <h3>The ONERA Nightmare Protocol</h3>
+            <h3>The Dream Journal Nightmare Protocol</h3>
 
-            <p>ONERA combines dream interpretation, IRT principles, and somatic release into a single integrated approach:</p>
+            <p>Dream Journal combines dream interpretation, IRT principles, and somatic release into a single integrated approach:</p>
             <ol>
                 <li><strong>Record</strong> &mdash; Capture the nightmare immediately upon waking (voice or text)</li>
                 <li><strong>Decode</strong> &mdash; Identify the core emotion and symbolic message</li>
@@ -453,13 +453,14 @@ footer {
                 <a href="/blog/posts/somatic-dream-release-guide.html">Somatic Dream Release</a>
                 <a href="/blog/posts/recurring-dreams-complete-guide.html">Recurring Dreams</a>
                 <a href="/blog/posts/lucid-dreaming-complete-guide.html">Lucid Dreaming</a>
+                <a href="/blog/posts/nightmare-meaning.html">Nightmares Dream Meaning</a>
             </div>
 
             <hr>
 
             <div class="article-cta">
-                <h3>Transform your nightmares with ONERA</h3>
-                <p>ONERA doesn't just interpret your nightmares &mdash; it helps you heal them. Record the nightmare, decode its message, locate the charge in your body, and release it through guided somatic exercises. Your worst dreams are carrying your best medicine. ONERA helps you receive it.</p>
+                <h3>Transform your nightmares with Dream Journal</h3>
+                <p>Dream Journal doesn't just interpret your nightmares &mdash; it helps you heal them. Record the nightmare, decode its message, locate the charge in your body, and release it through guided somatic exercises. Your worst dreams are carrying your best medicine. Dream Journal helps you receive it.</p>
                 <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
             </div>
 
@@ -502,8 +503,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

@@ -12,7 +12,7 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Snake Dream Meaning: What Your Subconscious Is Shedding | ONERA</title>
+    <title>Snake Dream Meaning: What Your Subconscious Is Shedding | Dream Journal</title>
     <meta name="description" content="Dreaming about snakes? Discover the Jungian meaning, hidden emotion, where it's stored in your body, and a 60-second somatic release exercise to resolve it.">
     <meta name="keywords" content="snake dream meaning, dream about snakes, snake in dream, snake bite dream, black snake dream, dream interpretation snake">
     <meta property="og:title" content="Snake Dream Meaning: What Your Subconscious Is Shedding">
@@ -20,10 +20,10 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/snake-dream-meaning.html">
     <meta property="og:image" content="https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=1200&q=80">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-03-01T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Snake Dream Meaning: What Your Subconscious Is Shedding">
     <meta name="twitter:site" content="@onera_dreams">
@@ -33,8 +33,8 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Snake Dream Meaning: What Your Subconscious Is Shedding",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-03-01"
     }
     </script>
@@ -237,7 +237,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -400,13 +400,15 @@ footer {
                 <a href="/blog/posts/spider-dream-meaning.html">Spider Dreams</a>
                 <a href="/blog/posts/water-dream-meaning.html">Water Dreams</a>
                 <a href="/blog/posts/death-dream-meaning.html">Death in Dreams</a>
+                <a href="/blog/posts/snake-bite-dream-meaning.html">Snake Bite Dream Meaning</a>
+                <a href="/blog/posts/snow-dream-meaning.html">Snow Dream Meaning</a>
             </div>
 
             <hr>
 
             <div class="article-cta">
                 <h3>Decode the transformation</h3>
-                <p>Onera maps your snake dream to the specific emotion and body location being activated, then guides you through a somatic release to complete the shedding process. 15 minutes. On your phone.</p>
+                <p>Dream Journal maps your snake dream to the specific emotion and body location being activated, then guides you through a somatic release to complete the shedding process. 15 minutes. On your phone.</p>
                 <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
             </div>
 
@@ -438,8 +440,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

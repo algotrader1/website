@@ -12,21 +12,21 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sleep Paralysis Dream Meaning: What Your Subconscious Is Telling You | ONERA</title>
+    <title>Sleep Paralysis Dream Meaning: What Your Subconscious Is Telling You | Dream Journal</title>
     <meta name="description" content="Dreaming about sleep paralysis? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta name="keywords" content="sleep paralysis dream meaning, dream about sleep paralysis, what does sleep paralysis mean in a dream, sleep paralysis dream interpretation, sleep paralysis dream meaning">
-    <meta property="og:title" content="Sleep Paralysis Dream Meaning: What Your Subconscious Is Telling You | ONERA">
+    <meta property="og:title" content="Sleep Paralysis Dream Meaning: What Your Subconscious Is Telling You | Dream Journal">
     <meta property="og:description" content="Dreaming about sleep paralysis? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/sleep-paralysis-dream-meaning.html">
     <meta property="og:image" content="https://images.unsplash.com/photo-1532693322450-2cb5c511067d?w=1200&q=80">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-03-01T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Dictionary">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Sleep Paralysis Dream Meaning: What Your Subconscious Is Telling You | ONERA">
+    <meta name="twitter:title" content="Sleep Paralysis Dream Meaning: What Your Subconscious Is Telling You | Dream Journal">
     <meta name="twitter:description" content="Dreaming about sleep paralysis? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta name="twitter:site" content="@onera_dreams">
     <link rel="canonical" href="https://dreaminsight.app/blog/posts/sleep-paralysis-dream-meaning.html">
@@ -34,9 +34,9 @@
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "Sleep Paralysis Dream Meaning: What Your Subconscious Is Telling You | ONERA",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "headline": "Sleep Paralysis Dream Meaning: What Your Subconscious Is Telling You | Dream Journal",
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-03-01",
         "description": "Dreaming about sleep paralysis? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it."
     }
@@ -248,7 +248,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -412,13 +412,15 @@ footer {
     <a href="/blog/posts/death-dream-meaning.html">Death dream meaning</a>
     <a href="/blog/posts/drowning-dream-meaning.html">Drowning dream meaning</a>
     <a href="/blog/posts/house-dream-meaning.html">House dream meaning</a>
+    <a href="/blog/posts/sister-dream-meaning.html">Sister Dream Meaning</a>
+    <a href="/blog/posts/sleep-paralysis-trauma.html">Sleep Paralysis and Trauma</a>
 </div>
 
 <hr>
 
 <div class="article-cta">
     <h3>When Your Body Speaks in Paralysis</h3>
-    <p>Sleep paralysis isn’t just a sleep disorder—it’s a somatic message, a way your body communicates what your mind can’t. Onera helps you decode these messages by mapping the emotions to specific body locations and guiding you through targeted somatic release exercises. Because the goal isn’t just to stop the paralysis. It’s to understand what it’s trying to tell you.</p>
+    <p>Sleep paralysis isn’t just a sleep disorder—it’s a somatic message, a way your body communicates what your mind can’t. Dream Journal helps you decode these messages by mapping the emotions to specific body locations and guiding you through targeted somatic release exercises. Because the goal isn’t just to stop the paralysis. It’s to understand what it’s trying to tell you.</p>
     <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
 </div>
 
@@ -460,8 +462,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

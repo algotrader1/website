@@ -12,7 +12,7 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why Do I Keep Having Strange Dreams? Harvard's 2025 Study Reveals Life-Changing Discovery | ONERA Blog</title>
+    <title>Why Do I Keep Having Strange Dreams? Harvard's 2025 Study Reveals Life-Changing Discovery | Dream Journal Blog</title>
     <meta name="description" content="Harvard's groundbreaking 2025 research reveals dreams actively build models of ourselves and the world, providing clues to our future course through sophisticated unconscious communication.">
     <meta name="keywords" content="Harvard 2025 dreams study, strange dreams meaning, unconscious mind models, dream neuroscience, Carl Jung collective unconscious, REM sleep research, dream symbols analysis">
     
@@ -22,10 +22,10 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/harvard-2025-strange-dreams.html">
     <meta property="og:image" content="https://dreaminsight.app/assets/harvard-2025-dreams.jpg">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2025-01-10T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Neuroscience">
     <meta property="og:tag" content="Harvard Research">
     <meta property="og:tag" content="Dream Analysis">
@@ -200,7 +200,7 @@ footer {
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dreaminsight.app/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://dreaminsight.app/blog/"},
-            {"@type": "ListItem", "position": 3, "name": "Why Do I Keep Having Strange Dreams? Harvard's 2025 Study Reveals Life-Changing Discovery | ONERA Blog"}
+            {"@type": "ListItem", "position": 3, "name": "Why Do I Keep Having Strange Dreams? Harvard's 2025 Study Reveals Life-Changing Discovery | Dream Journal Blog"}
         ]
     }
     </script>
@@ -209,7 +209,7 @@ footer {
 <body>
 <!-- Navigation -->
     <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -332,6 +332,14 @@ footer {
         </div>
 
 
+<h2>Related Dreams</h2>
+<div class="related-dreams">
+    <a href="/blog/posts/hands-dream-meaning.html">Hands Dream Meaning</a>
+    <a href="/blog/posts/harvard-dreams-7-benefits.html">Why Do We Dream? Harvard Study Reveals 7 Life-Changing Benefits Your Unconscious Mind Has Been Trying to Tell You</a>
+    <a href="/blog/posts/harvard-dreams-revolutionary-discovery.html">Why Do We Dream? Harvard's Revolutionary Discovery Changes Everything We Thought We Knew</a>
+    <a href="/blog/posts/stanford-strange-dreams-true-self.html">Stanford Study Reveals Why Your Strange Dreams Hold the Key to Understanding Your True Self</a>
+</div>
+
             <div class="article-cta">
                 <h3>The Missing Piece in Your Self-Discovery Journey</h3>
                 <p>If you've tried meditation apps, journaling prompts, or wellness routines but still feel something's missing, it's because you've been ignoring one-third of your life—your dreams. While conscious self-improvement focuses on your waking mind, true transformation requires integrating your unconscious wisdom.</p>
@@ -364,7 +372,7 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
 
     <script>
@@ -411,5 +419,18 @@ footer {
         });
     </script>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

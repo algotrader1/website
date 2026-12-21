@@ -12,7 +12,7 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dream Analysis: Your Complete Guide to Understanding Your Subconscious Mind | ONERA Blog</title>
+    <title>Dream Analysis: Your Complete Guide to Understanding Your Subconscious Mind | Dream Journal Blog</title>
     <meta name="description" content="Discover the science behind dream analysis, from Freud to Jung to modern AI. Learn 5 practical techniques to unlock your subconscious wisdom and transform your life through dream interpretation.">
     <meta name="keywords" content="dream analysis, dream interpretation, Freud dream analysis, Jung dream analysis, AI dream analysis, dream symbols, subconscious mind, dream therapy">
     
@@ -22,10 +22,10 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/complete-guide-dream-analysis.html">
     <meta property="og:image" content="https://dreaminsight.app/assets/dream-analysis-guide.jpg">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2025-01-11T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Psychology">
     <meta property="og:tag" content="Dream Analysis">
     <meta property="og:tag" content="Jung">
@@ -200,7 +200,7 @@ footer {
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dreaminsight.app/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://dreaminsight.app/blog/"},
-            {"@type": "ListItem", "position": 3, "name": "Dream Analysis: Your Complete Guide to Understanding Your Subconscious Mind | ONERA Blog"}
+            {"@type": "ListItem", "position": 3, "name": "Dream Analysis: Your Complete Guide to Understanding Your Subconscious Mind | Dream Journal Blog"}
         ]
     }
     </script>
@@ -209,7 +209,7 @@ footer {
 <body>
 <!-- Navigation -->
     <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -391,6 +391,14 @@ footer {
 
             <p><em>This article draws from the dreamwork principles and techniques developed by Dr. David G. Benner, whose research has made dream analysis accessible to modern practitioners seeking self-understanding and personal growth.</em></p>
 
+<h2>Related Dreams</h2>
+<div class="related-dreams">
+    <a href="/blog/posts/compass-dream-meaning.html">Compass Dream Meaning</a>
+    <a href="/blog/posts/shadow-work-dreams-guide.html">Shadow Work Through Dreams</a>
+    <a href="/blog/posts/complete-guide-dream-interpretation.html">The Complete Guide to Dream Interpretation</a>
+    <a href="/blog/posts/lucid-dreaming-complete-guide.html">Lucid Dreaming</a>
+</div>
+
             <hr>
 
             <div class="article-cta">
@@ -413,7 +421,7 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
 
     <script>
@@ -460,5 +468,18 @@ footer {
         });
     </script>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

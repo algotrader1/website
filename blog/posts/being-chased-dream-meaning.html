@@ -12,7 +12,7 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Being Chased Dream Meaning: What You're Running From (And Where It's Stored) | ONERA</title>
+    <title>Being Chased Dream Meaning: What You're Running From (And Where It's Stored) | Dream Journal</title>
     <meta name="description" content="Dreaming about being chased? Discover the Jungian meaning, what emotion is driving the dream, where it's stored in your body, and how to release it.">
     <meta name="keywords" content="being chased dream meaning, dream about being chased, chased in dream, running away dream, someone chasing me dream, chase dream interpretation">
     <meta property="og:title" content="Being Chased Dream Meaning: What You're Running From (And Where It's Stored)">
@@ -20,10 +20,10 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/being-chased-dream-meaning.html">
     <meta property="og:image" content="https://images.unsplash.com/photo-1532693322450-2cb5c511067d?w=1200&q=80">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-01-21T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Being Chased Dream Meaning: What You're Running From">
     <meta name="twitter:site" content="@onera_dreams">
@@ -33,8 +33,8 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Being Chased Dream Meaning: What You're Running From (And Where It's Stored)",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-01-21"
     }
     </script>
@@ -237,7 +237,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -386,13 +386,15 @@ footer {
                 <a href="/blog/posts/snake-dream-meaning.html">Snake Dreams</a>
                 <a href="/blog/posts/being-trapped-dream-meaning.html">Being Trapped</a>
                 <a href="/blog/posts/cant-scream-dream-meaning.html">Can't Scream</a>
+                <a href="/blog/posts/bee-dream-meaning.html">Bee Dream Meaning</a>
+                <a href="/blog/posts/hip-tension-emotional-meaning.html">Hip Tension and Emotions</a>
             </div>
 
             <hr>
 
             <div class="article-cta">
                 <h3>Stop running. Start releasing.</h3>
-                <p>Onera decodes what's chasing you in your dreams, maps the activation to your body, and guides you through a somatic release. 15 minutes to complete what the dream started.</p>
+                <p>Dream Journal decodes what's chasing you in your dreams, maps the activation to your body, and guides you through a somatic release. 15 minutes to complete what the dream started.</p>
                 <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
             </div>
 
@@ -424,8 +426,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

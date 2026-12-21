@@ -12,17 +12,17 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shadow Work Through Dreams: A Complete Guide to Jungian Dream Analysis | ONERA</title>
+    <title>Shadow Work Through Dreams: A Complete Guide to Jungian Dream Analysis | Dream Journal</title>
     <meta name="description" content="Learn how to use your dreams for Jungian shadow work. Discover the shadow archetypes in dreams, where shadow emotions live in your body, and how to integrate them through somatic release.">
     <meta name="keywords" content="shadow work dreams, Jungian dream analysis, shadow self dreams, dark figure dream, being chased dream shadow, dream shadow work guide, Carl Jung dreams">
     <meta property="og:title" content="Shadow Work Through Dreams: A Complete Guide to Jungian Dream Analysis">
     <meta property="og:description" content="Your darkest dream characters are parts of yourself asking to be seen. Learn the Jungian approach to shadow integration through dreams.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/shadow-work-dreams-guide.html">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-01-28T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Guides">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Shadow Work Through Dreams: A Complete Guide to Jungian Dream Analysis">
@@ -34,8 +34,8 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Shadow Work Through Dreams: A Complete Guide to Jungian Dream Analysis",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-01-28",
         "description": "Learn how to use your dreams for Jungian shadow work. Discover the shadow archetypes in dreams, where shadow emotions live in your body, and how to integrate them through somatic release."
     }
@@ -255,7 +255,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -439,13 +439,16 @@ footer {
                 <a href="/blog/posts/nightmare-healing-guide.html">Nightmare Healing</a>
                 <a href="/blog/posts/recurring-dreams-complete-guide.html">Recurring Dreams</a>
                 <a href="/blog/posts/lucid-dreaming-complete-guide.html">Lucid Dreaming</a>
+                <a href="/blog/posts/jung-addiction-recovery-adhd.html">Why Jungian Dream Analysis Could Be the Missing Key to Addiction Recovery and ADHD Management</a>
+                <a href="/blog/posts/shame-dream-meaning.html">Feeling Shame Dream Meaning</a>
+                <a href="/blog/posts/therapy-alternatives-that-work.html">Beyond Therapy</a>
             </div>
 
             <hr>
 
             <div class="article-cta">
-                <h3>Begin your shadow work with ONERA</h3>
-                <p>ONERA identifies the Shadow archetypes in your dreams, maps the rejected emotion to your body, and guides you through a personalized integration exercise. The Shadow doesn't need to be defeated. It needs to be welcomed home.</p>
+                <h3>Begin your shadow work with Dream Journal</h3>
+                <p>Dream Journal identifies the Shadow archetypes in your dreams, maps the rejected emotion to your body, and guides you through a personalized integration exercise. The Shadow doesn't need to be defeated. It needs to be welcomed home.</p>
                 <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
             </div>
 
@@ -488,8 +491,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

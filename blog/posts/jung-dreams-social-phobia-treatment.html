@@ -12,7 +12,7 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why Dreams Are the Secret to Treatment of Social Phobia (And How Jung Proved It Works) | ONERA Blog</title>
+    <title>Why Dreams Are the Secret to Treatment of Social Phobia (And How Jung Proved It Works) | Dream Journal Blog</title>
     <meta name="description" content="Discover how Jungian dream analysis can treat social phobia. Research by Dr. Khodarahimi proves these ancient techniques work in modern therapy, revealing how dreams unlock healing through unconscious wisdom.">
     <meta name="keywords" content="Jung dream analysis, social phobia treatment, Carl Jung, dream therapy, unconscious mind, dream symbols, Khodarahimi research, anxiety treatment">
     
@@ -22,10 +22,10 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/jung-dreams-social-phobia-treatment.html">
     <meta property="og:image" content="https://dreaminsight.app/assets/jung-social-phobia.jpg">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2025-01-12T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Psychology">
     <meta property="og:tag" content="Jungian Psychology">
     <meta property="og:tag" content="Dream Therapy">
@@ -200,7 +200,7 @@ footer {
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dreaminsight.app/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://dreaminsight.app/blog/"},
-            {"@type": "ListItem", "position": 3, "name": "Why Dreams Are the Secret to Treatment of Social Phobia (And How Jung Proved It Works) | ONERA Blog"}
+            {"@type": "ListItem", "position": 3, "name": "Why Dreams Are the Secret to Treatment of Social Phobia (And How Jung Proved It Works) | Dream Journal Blog"}
         ]
     }
     </script>
@@ -209,7 +209,7 @@ footer {
 <body>
 <!-- Navigation -->
     <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -277,7 +277,7 @@ footer {
 
             <p>While traditional <strong>dream analysis therapy</strong> requires expensive sessions with trained analysts, technology is making these insights accessible to everyone. <strong>Dream analysis AI</strong> can now identify common symbols and patterns, offering personalized interpretations based on your unique dream history.</p>
 
-            <p>Apps like Onera combine Jung's proven methods with modern convenience, offering:</p>
+            <p>Apps like Dream Journal combine Jung's proven methods with modern convenience, offering:</p>
 
             <ul>
                 <li><strong>Instant dream symbol analysis</strong> from thousands of traditions</li>
@@ -331,6 +331,14 @@ footer {
         </div>
 
 
+<h2>Related Dreams</h2>
+<div class="related-dreams">
+    <a href="/blog/posts/jungle-dream-meaning.html">Jungle Dream Meaning</a>
+    <a href="/blog/posts/jung-addiction-recovery-adhd.html">Why Jungian Dream Analysis Could Be the Missing Key to Addiction Recovery and ADHD Management</a>
+    <a href="/blog/posts/mit-dreams-secret-language-self-discovery.html">What Do Your Dreams Really Mean?</a>
+    <a href="/blog/posts/trauma-healing-without-therapy.html">Healing Trauma Without Therapy</a>
+</div>
+
             <div class="article-cta">
                 <h3>Ready to unlock your true self?</h3>
                 <p>Your dreams are waiting to show you who you've always avoided becoming. The question isn't whether your dreams have meaning – it's whether you're ready to listen.</p>
@@ -355,7 +363,7 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
 
     <script>
@@ -402,5 +410,18 @@ footer {
         });
     </script>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

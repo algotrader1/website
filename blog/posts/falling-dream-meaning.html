@@ -12,7 +12,7 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Falling Dream Meaning: Why You Dream About Falling (And Where It Lives in Your Body) | ONERA</title>
+    <title>Falling Dream Meaning: Why You Dream About Falling (And Where It Lives in Your Body) | Dream Journal</title>
     <meta name="description" content="Dreaming about falling? Discover the Jungian meaning behind falling dreams, what emotion is being released, and the somatic exercise that stops the recurrence.">
     <meta name="keywords" content="falling dream meaning, dream about falling, what does falling in a dream mean, falling in dream meaning, dream of falling, why do I dream about falling, falling off a cliff dream, falling dream interpretation">
     <meta property="og:title" content="Falling Dream Meaning: Why You Dream About Falling">
@@ -20,10 +20,10 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/falling-dream-meaning.html">
     <meta property="og:image" content="https://images.unsplash.com/photo-1507400492013-162706c8c05e?w=1200&q=80">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-02-06T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Dictionary">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Falling Dream Meaning: Why You Dream About Falling">
@@ -35,8 +35,8 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Falling Dream Meaning: Why You Dream About Falling (And Where It Lives in Your Body)",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-02-06",
         "description": "Dreaming about falling? Discover the Jungian meaning behind falling dreams, what emotion is being released, and the somatic exercise that stops the recurrence."
     }
@@ -248,7 +248,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -409,13 +409,15 @@ footer {
                 <a href="/blog/posts/teeth-falling-out-dream-meaning.html">Teeth Falling Out</a>
                 <a href="/blog/posts/water-dream-meaning.html">Water Dreams</a>
                 <a href="/blog/posts/flying-dream-meaning.html">Flying Dreams</a>
+                <a href="/blog/posts/eyes-dream-meaning.html">Eyes Dream Meaning</a>
+                <a href="/blog/posts/hair-falling-out-dream-meaning.html">Hair Falling Out Dream Meaning</a>
             </div>
 
             <hr>
 
             <div class="article-cta">
-                <h3>Decode your falling dream in Onera</h3>
-                <p>Onera identifies the specific emotion your falling dream is processing, maps it to where it's stored in your body, and guides a personalized somatic release. The ground comes back. In 15 minutes.</p>
+                <h3>Decode your falling dream in Dream Journal</h3>
+                <p>Dream Journal identifies the specific emotion your falling dream is processing, maps it to where it's stored in your body, and guides a personalized somatic release. The ground comes back. In 15 minutes.</p>
                 <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
             </div>
 
@@ -454,8 +456,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

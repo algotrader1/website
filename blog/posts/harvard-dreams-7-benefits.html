@@ -12,7 +12,7 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why Do We Dream? Harvard Study Reveals 7 Life-Changing Benefits Your Unconscious Mind Has Been Trying to Tell You | ONERA Blog</title>
+    <title>Why Do We Dream? Harvard Study Reveals 7 Life-Changing Benefits Your Unconscious Mind Has Been Trying to Tell You | Dream Journal Blog</title>
     <meta name="description" content="Harvard's groundbreaking research validates Carl Jung's dream analysis, revealing 7 transformative benefits of understanding your unconscious messages through dreams.">
     <meta name="keywords" content="Harvard dreams study, Carl Jung dream analysis, unconscious mind benefits, dream interpretation, Jungian dream analysis, dream therapy, self-discovery">
     
@@ -22,10 +22,10 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/harvard-dreams-7-benefits.html">
     <meta property="og:image" content="https://dreaminsight.app/assets/harvard-dreams-benefits.jpg">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="article:published_time" content="2025-01-10T00:00:00Z">
-    <meta property="article:author" content="ONERA Research Team">
+    <meta property="article:author" content="Dream Journal">
     <meta property="article:section" content="Psychology">
     <meta property="article:tag" content="Harvard Research">
     <meta property="article:tag" content="Dream Analysis">
@@ -200,7 +200,7 @@ footer {
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dreaminsight.app/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://dreaminsight.app/blog/"},
-            {"@type": "ListItem", "position": 3, "name": "Why Do We Dream? Harvard Study Reveals 7 Life-Changing Benefits Your Unconscious Mind Has Been Trying to Tell You | ONERA Blog"}
+            {"@type": "ListItem", "position": 3, "name": "Why Do We Dream? Harvard Study Reveals 7 Life-Changing Benefits Your Unconscious Mind Has Been Trying to Tell You | Dream Journal Blog"}
         ]
     }
     </script>
@@ -209,7 +209,7 @@ footer {
 <body>
 <!-- Navigation -->
     <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -311,6 +311,14 @@ footer {
         </div>
 
 
+<h2>Related Dreams</h2>
+<div class="related-dreams">
+    <a href="/blog/posts/dream-journal-benefits.html">Dream Journaling</a>
+    <a href="/blog/posts/harvard-2025-strange-dreams.html">Why Do I Keep Having Strange Dreams?</a>
+    <a href="/blog/posts/pmc-dreams-people-past-hidden-messages.html">Why Do We Keep Dreaming About People We Haven't Seen in Years?</a>
+    <a href="/blog/posts/jmu-dream-study.html">Why Do Dreams Feel So Random and Chaotic?</a>
+</div>
+
             <div class="article-cta">
                 <h3>The Revolution Is Personal: Your Unconscious Holds Your Answers</h3>
                 <p>What makes this approach revolutionary isn't just the Harvard validation—it's the recognition that you already possess all the wisdom you need. Unlike external gurus or one-size-fits-all solutions, dream analysis app technology and traditional techniques help you decode your own internal guidance system.</p>
@@ -339,7 +347,7 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
 
     <script>
@@ -386,5 +394,18 @@ footer {
         });
     </script>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

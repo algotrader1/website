@@ -12,7 +12,7 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dreams in Modern Psychotherapy: The Hidden Key Your Therapist Might Not Be Using | ONERA Blog</title>
+    <title>Dreams in Modern Psychotherapy: The Hidden Key Your Therapist Might Not Be Using | Dream Journal Blog</title>
     <meta name="description" content="Discover why 70% of therapy clients who work with dreams see significant improvement. Learn about modern dream analysis techniques and how AI is revolutionizing psychotherapy.">
     <meta name="keywords" content="dreams psychotherapy, dream analysis therapy, modern psychotherapy, Jung dream analysis, Freud dream analysis, AI dream analysis, therapy techniques">
     
@@ -22,10 +22,10 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/dreams-modern-psychotherapy.html">
     <meta property="og:image" content="https://dreaminsight.app/assets/dreams-psychotherapy.jpg">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2025-01-12T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Psychology">
     <meta property="og:tag" content="Psychotherapy">
     <meta property="og:tag" content="Dream Analysis">
@@ -200,7 +200,7 @@ footer {
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dreaminsight.app/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://dreaminsight.app/blog/"},
-            {"@type": "ListItem", "position": 3, "name": "Dreams in Modern Psychotherapy: The Hidden Key Your Therapist Might Not Be Using | ONERA Blog"}
+            {"@type": "ListItem", "position": 3, "name": "Dreams in Modern Psychotherapy: The Hidden Key Your Therapist Might Not Be Using | Dream Journal Blog"}
         ]
     }
     </script>
@@ -209,7 +209,7 @@ footer {
 <body>
 <!-- Navigation -->
     <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -325,9 +325,9 @@ footer {
 
             <h2>Unlock Your Dreams, Unlock Yourself</h2>
 
-            <p>This is where Onera comes in - a revolutionary dream analysis app that combines the wisdom of traditional approaches with cutting-edge AI technology.</p>
+            <p>This is where Dream Journal comes in - a revolutionary dream analysis app that combines the wisdom of traditional approaches with cutting-edge AI technology.</p>
 
-            <p>Onera doesn't just tell you what your dreams "mean." It helps you:</p>
+            <p>Dream Journal doesn't just tell you what your dreams "mean." It helps you:</p>
 
             <ul>
                 <li><strong>Analyze dreams with sophisticated symbol recognition</strong></li>
@@ -448,9 +448,17 @@ footer {
         </div>
 
 
+<h2>Related Dreams</h2>
+<div class="related-dreams">
+    <a href="/blog/posts/brakes-not-working-dream-meaning.html">Brakes Not Working Dream Meaning</a>
+    <a href="/blog/posts/dreams-reveal-what-therapy-cant.html">What Your Dreams Know That Your Therapist Doesn't</a>
+    <a href="/blog/posts/emotionally-unavailable-man-why.html">The Emotionally Unavailable Man</a>
+    <a href="/blog/posts/jung-addiction-recovery-adhd.html">Why Jungian Dream Analysis Could Be the Missing Key to Addiction Recovery and ADHD Management</a>
+</div>
+
             <div class="article-cta">
                 <h3>Ready to unlock the transformative power of your dreams?</h3>
-                <p>Download Onera today and discover what your mind has been trying to tell you all along. With personalized AI analysis and insights from thousands of years of dream wisdom, you'll finally understand the language your subconscious speaks every night. Your breakthrough might be just one dream away.</p>
+                <p>Download Dream Journal today and discover what your mind has been trying to tell you all along. With personalized AI analysis and insights from thousands of years of dream wisdom, you'll finally understand the language your subconscious speaks every night. Your breakthrough might be just one dream away.</p>
             </div>
         </article>
     </div>
@@ -468,7 +476,7 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
 
     <script>
@@ -515,5 +523,18 @@ footer {
         });
     </script>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

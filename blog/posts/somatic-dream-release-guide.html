@@ -12,17 +12,17 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Where Dreams Live in Your Body: The Somatic Dream Release Guide | ONERA</title>
+    <title>Where Dreams Live in Your Body: The Somatic Dream Release Guide | Dream Journal</title>
     <meta name="description" content="Discover where your dream emotions are stored in your body and how to release them. The complete guide to somatic dream release — jaw tension, chest tightness, stomach anxiety, and targeted exercises.">
     <meta name="keywords" content="somatic dream release, dreams body connection, where dreams live in body, dream body tension, somatic therapy dreams, body keeps the score dreams, dream emotions body">
     <meta property="og:title" content="Where Dreams Live in Your Body: The Somatic Dream Release Guide">
     <meta property="og:description" content="Your dreams don't just live in your mind — they live in your jaw, your chest, your stomach. Learn where each dream emotion is stored and how to release it.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/somatic-dream-release-guide.html">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-01-31T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Guides">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Where Dreams Live in Your Body: The Somatic Dream Release Guide">
@@ -34,8 +34,8 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Where Dreams Live in Your Body: The Somatic Dream Release Guide",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-01-31",
         "description": "Discover where your dream emotions are stored in your body and how to release them. The complete guide to somatic dream release with targeted exercises for every dream type."
     }
@@ -255,7 +255,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -476,13 +476,15 @@ footer {
                 <a href="/blog/posts/recurring-dreams-complete-guide.html">Recurring Dreams</a>
                 <a href="/blog/posts/nightmare-healing-guide.html">Nightmare Healing</a>
                 <a href="/blog/posts/lucid-dreaming-complete-guide.html">Lucid Dreaming</a>
+                <a href="/blog/posts/snow-dream-meaning.html">Snow Dream Meaning</a>
+                <a href="/blog/posts/somatic-experiencing-at-home.html">Somatic Experiencing at Home</a>
             </div>
 
             <hr>
 
             <div class="article-cta">
-                <h3>Let ONERA guide your somatic release</h3>
-                <p>ONERA decodes your dream, identifies the emotion, maps it to the exact location in your body, and walks you through a personalized somatic release exercise &mdash; all within minutes of waking. The dream is the message. The body is where it lives. Release is how it heals.</p>
+                <h3>Let Dream Journal guide your somatic release</h3>
+                <p>Dream Journal decodes your dream, identifies the emotion, maps it to the exact location in your body, and walks you through a personalized somatic release exercise &mdash; all within minutes of waking. The dream is the message. The body is where it lives. Release is how it heals.</p>
                 <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
             </div>
 
@@ -525,8 +527,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

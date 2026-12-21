@@ -12,7 +12,7 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dream About Your Ex Meaning: Why They Keep Showing Up (And What Your Body Remembers) | ONERA</title>
+    <title>Dream About Your Ex Meaning: Why They Keep Showing Up (And What Your Body Remembers) | Dream Journal</title>
     <meta name="description" content="Dreaming about your ex? It's not about them. Discover the Jungian meaning, what unresolved pattern they represent, and the somatic release that ends the cycle.">
     <meta name="keywords" content="dream about ex meaning, dreaming about ex, what does it mean to dream about your ex, dream about ex boyfriend, dream about ex girlfriend, why do I keep dreaming about my ex, ex in dream meaning, dream about ex you don't talk to">
     <meta property="og:title" content="Dream About Your Ex Meaning: Why They Keep Showing Up">
@@ -20,10 +20,10 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/dream-about-ex-meaning.html">
     <meta property="og:image" content="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1200&q=80">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-02-03T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Dictionary">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Dream About Your Ex Meaning: Why They Keep Showing Up">
@@ -35,8 +35,8 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Dream About Your Ex Meaning: Why They Keep Showing Up (And What Your Body Remembers)",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-02-03",
         "description": "Dreaming about your ex? It's not about them. Discover the Jungian meaning, what unresolved pattern they represent, and the somatic release that ends the cycle."
     }
@@ -248,7 +248,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -422,8 +422,8 @@ footer {
             <hr>
 
             <div class="article-cta">
-                <h3>Decode your ex dream in Onera</h3>
-                <p>Onera identifies the specific attachment pattern your ex dream is processing, maps it to where it's stored in your body, and guides a personalized somatic release. Stop replaying the pattern. Complete the cycle &mdash; in 15 minutes.</p>
+                <h3>Decode your ex dream in Dream Journal</h3>
+                <p>Dream Journal identifies the specific attachment pattern your ex dream is processing, maps it to where it's stored in your body, and guides a personalized somatic release. Stop replaying the pattern. Complete the cycle &mdash; in 15 minutes.</p>
                 <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
             </div>
 
@@ -462,8 +462,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>

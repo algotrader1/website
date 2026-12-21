@@ -12,21 +12,21 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>War / Battle Dream Meaning: What Your Subconscious Is Telling You | ONERA</title>
+    <title>War / Battle Dream Meaning: What Your Subconscious Is Telling You | Dream Journal</title>
     <meta name="description" content="Dreaming about war / battle? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta name="keywords" content="war / battle dream meaning, dream about war / battle, what does war / battle mean in a dream, war / battle dream interpretation, war dream meaning">
-    <meta property="og:title" content="War / Battle Dream Meaning: What Your Subconscious Is Telling You | ONERA">
+    <meta property="og:title" content="War / Battle Dream Meaning: What Your Subconscious Is Telling You | Dream Journal">
     <meta property="og:description" content="Dreaming about war / battle? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://dreaminsight.app/blog/posts/war-dream-meaning.html">
     <meta property="og:image" content="https://images.unsplash.com/photo-1507400492013-162706c8c05e?w=1200&q=80">
-    <meta property="og:site_name" content="ONERA">
+    <meta property="og:site_name" content="Dream Journal">
     <meta property="og:locale" content="en_US">
     <meta property="og:published_time" content="2026-03-07T00:00:00Z">
-    <meta property="og:author" content="ONERA Research Team">
+    <meta property="og:author" content="Dream Journal">
     <meta property="og:section" content="Dream Dictionary">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="War / Battle Dream Meaning: What Your Subconscious Is Telling You | ONERA">
+    <meta name="twitter:title" content="War / Battle Dream Meaning: What Your Subconscious Is Telling You | Dream Journal">
     <meta name="twitter:description" content="Dreaming about war / battle? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it.">
     <meta name="twitter:site" content="@onera_dreams">
     <link rel="canonical" href="https://dreaminsight.app/blog/posts/war-dream-meaning.html">
@@ -34,9 +34,9 @@
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "War / Battle Dream Meaning: What Your Subconscious Is Telling You | ONERA",
-        "author": {"@type": "Organization", "name": "ONERA Research Team"},
-        "publisher": {"@type": "Organization", "name": "ONERA"},
+        "headline": "War / Battle Dream Meaning: What Your Subconscious Is Telling You | Dream Journal",
+        "author": {"@type": "Organization", "name": "Dream Journal"},
+        "publisher": {"@type": "Organization", "name": "Dream Journal"},
         "datePublished": "2026-03-07",
         "description": "Dreaming about war / battle? Discover the Jungian meaning, where this emotion is stored in your body, and the somatic release exercise that resolves it."
     }
@@ -248,7 +248,7 @@ footer {
 </head>
 <body>
 <nav>
-    <a href="/" class="nav-logo">Onera</a>
+    <a href="/" class="nav-logo">Dream Journal</a>
     <div class="nav-links">
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Letter</a>
@@ -415,13 +415,14 @@ footer {
     <a href="/blog/posts/falling-dream-meaning.html">Falling Dream Meaning</a>
     <a href="/blog/posts/fire-dream-meaning.html">Fire Dream Meaning</a>
     <a href="/blog/posts/house-dream-meaning.html">House Dream Meaning</a>
+    <a href="/blog/posts/wall-dream-meaning.html">Wall Dream Meaning</a>
 </div>
 
 <hr>
 
 <div class="article-cta">
     <h3>When the Battlefield Follows You Home</h3>
-    <p>War dreams aren’t just about the past—they’re a map of where your nervous system is still at war. Onera helps you trace the emotional shrapnel to its source, body by body, sensation by sensation. Then, with somatic release exercises tailored to your dream, you can finally lay down your arms.</p>
+    <p>War dreams aren’t just about the past—they’re a map of where your nervous system is still at war. Dream Journal helps you trace the emotional shrapnel to its source, body by body, sensation by sensation. Then, with somatic release exercises tailored to your dream, you can finally lay down your arms.</p>
     <a href="/quiz/">Discover What Your Dreams Mean &rarr;</a>
 </div>
 
@@ -463,8 +464,21 @@ footer {
         <a href="/blog">Blog</a>
         <a href="/founders-letter.html">Founder's Letter</a>
     </div>
-    <div class="footer-copyright">&copy; 2026 Onera. All rights reserved.</div>
+    <div class="footer-copyright">&copy; 2026 Dream Journal. All rights reserved.</div>
 </footer>
     <script src="/email-capture.js"></script>
+<!-- store_click tracking -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.apple.com"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'store_click', {
+    page_path: location.pathname,
+    link_position: a.closest('nav, header') ? 'nav' : (a.closest('footer') ? 'footer' : 'body'),
+    link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+    link_url: a.href
+  });
+});
+</script>
 </body>
 </html>
